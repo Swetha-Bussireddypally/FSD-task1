@@ -1,0 +1,1 @@
+B.prototype=Object.create(A.prototype);
